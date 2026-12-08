@@ -1,0 +1,2 @@
+# Data
+Acquire EuroSAT RGB/MS and relevant CORINE and OpenStreetMap inputs from their original providers. Exploratory notebooks also use UCMerced. Check source licences and attribution before redistribution. Place extracted datasets under this directory following notebook paths. Historical processed CSVs are referenced relative to the working directory; keep local copies at repository root or update paths. No data included.

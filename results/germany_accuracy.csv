@@ -1,0 +1,5 @@
+model,accuracy_percent,epoch,source
+RGB CNN,88.94,10,03_germany_training
+Multispectral CNN,93.02,10,03_germany_training
+GIS only,37.92,20,03_germany_training
+Fusion,93.12,10,03_germany_training
